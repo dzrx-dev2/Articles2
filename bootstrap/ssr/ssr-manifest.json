@@ -1,0 +1,16 @@
+{
+  "\u0000plugin-vue:export-helper": [],
+  "resources/js/Components/ArticleDetail.vue": [],
+  "resources/js/Components/ArticleForm.vue": [],
+  "resources/js/Components/ArticleList.vue": [],
+  "resources/js/Components/ArticleList.vue?vue&type=style&index=0&scoped=fd367d12&lang.css": [],
+  "resources/js/Layouts/AppLayout.vue": [],
+  "resources/js/Pages/Articles/Create.vue": [],
+  "resources/js/Pages/Articles/Edit.vue": [],
+  "resources/js/Pages/Articles/Index.vue": [],
+  "resources/js/Pages/Articles/Show.vue": [],
+  "resources/js/Pages/auth/Login.vue": [],
+  "resources/js/Pages/auth/Register.vue": [],
+  "resources/js/app.js": [],
+  "resources/js/bootstrap.js": []
+}
